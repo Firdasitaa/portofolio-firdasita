@@ -3,7 +3,7 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { motion } from "framer-motion"
-import { Github, Figma } from "lucide-react"
+import { Github, Figma, ExternalLink } from "lucide-react"
 
 const projects = [
   {
@@ -33,6 +33,13 @@ const projects = [
     image: "/projects/project4.png",
     link: "https://github.com/Firdasitaa/qrcode-testing",
     icon: "github",
+  },
+  {
+    title: "Sistem KeSORGA Berbasis Web",
+    description: "Aplikasi web jimpitan dan ronda digital yang digunakan untuk mengelola data warga, data rumah, data pengguna, kelompok ronda, transaksi iuran jimpitan, serta presensi ronda dalam satu sistem terintegrasi. Sistem dilengkapi fitur pelaporan dan rekap data untuk mendukung administrasi lingkungan yang lebih efektif, terstruktur, dan mudah dipantau.",
+    image: "/projects/project5.png",
+    link: "https://kesorga.vmp.my.id",
+    icon: "external",
   },
 ]
 
@@ -94,10 +101,12 @@ export function ProjectSection() {
                   >
                     <a href={project.link} target="_blank" rel="noopener noreferrer">
                       {project.icon === "figma" ? (
-                        <Figma className="w-4 h-4 mr-2 group-hover/btn:rotate-12 transition-transform" />
-                      ) : (
-                        <Github className="w-4 h-4 mr-2 group-hover/btn:rotate-12 transition-transform" />
-                      )}
+                          <Figma className="w-4 h-4 mr-2 group-hover/btn:rotate-12 transition-transform" />
+                        ) : project.icon === "external" ? (
+                          <ExternalLink className="w-4 h-4 mr-2 group-hover/btn:rotate-12 transition-transform" />
+                        ) : (
+                          <Github className="w-4 h-4 mr-2 group-hover/btn:rotate-12 transition-transform" />
+                        )}
                       Link Project
                     </a>
                   </Button>

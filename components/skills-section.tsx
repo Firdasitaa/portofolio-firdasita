@@ -11,8 +11,13 @@ const hardSkills = {
   webDevelopment: [
     { name: "HTML", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" },
     { name: "CSS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" },
+    { name: "JavaScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" },
+    { name: "TypeScript", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" },
+    { name: "React", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" },
+    { name: "Next.js", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" },
     { name: "Java", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" },
     { name: "PHP", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" },
+    { name: "MySQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" },
     { name: "phpMyAdmin", icon: "https://www.phpmyadmin.net/static/images/logo.png" },
     { name: "XAMPP", icon: "https://cdn.simpleicons.org/xampp/FB7A24" },
     { name: "GitHub", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" }
@@ -21,6 +26,8 @@ const hardSkills = {
     { name: "Word", icon: "https://img.icons8.com/color/96/microsoft-word-2019--v2.png" },
     { name: "Excel", icon: "https://img.icons8.com/color/96/microsoft-excel-2019--v1.png" },
     { name: "Google Drive", icon: "https://img.icons8.com/color/96/google-drive--v1.png" },
+    { name: "Google Docs", icon: "https://img.icons8.com/color/96/google-docs--v1.png" },
+    { name: "Google Sheets", icon: "https://img.icons8.com/color/96/google-sheets--v1.png" },
     { name: "PowerPoint", icon: "https://img.icons8.com/color/96/microsoft-powerpoint-2019--v1.png" }
   ],
   design: [

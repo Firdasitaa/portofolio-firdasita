@@ -40,6 +40,21 @@ const certificates = [
     ],
   },
   {
+    title: "Seminar Nasional: Pendidikan di Era AI",
+    issuer: "Himpunan Mahasiswa Sistem Informasi, Universitas Teknologi Digital Indonesia",
+    year: "2025",
+    description: "Sertifikat peserta Seminar Nasional dengan tema 'Pendidikan di Era AI: Dari Peluang Tranformasi hingga Tantangan Implementasi' yang diselenggarakan oleh Himpunan Mahasiswa Sistem Informasi di Universitas Teknologi Digital Indonesia pada tanggal 16 Maret 2025. Seminar ini membahas transformasi pendidikan dengan integrasi kecerdasan buatan dan tantangan implementasinya.",
+    image: "/certificates/seminar-nasional-ai-2025.png",
+    link: "/certificates/seminar-nasional-ai-2025.pdf",
+    skills: [
+      "Artificial Intelligence",
+      "Education Technology",
+      "Digital Transformation",
+      "AI Implementation",
+      "Future of Education"
+    ],
+  },
+    {
     title: "Sertifikat Sekretaris UKM WAMIKA UTDI",
     issuer: "UKM WAMIKA, Universitas Teknologi Digital Indonesia",
     year: "2024",
@@ -54,19 +69,34 @@ const certificates = [
       "Event Management"
     ],
   },
-  {
-    title: "Seminar Nasional: Pendidikan di Era AI",
-    issuer: "Himpunan Mahasiswa Sistem Informasi, Universitas Teknologi Digital Indonesia",
+    {
+    title: "Sertifikat Sie Konsumsi UKM WAMIKA UTDI",
+    issuer: "UKM WAMIKA, Universitas Teknologi Digital Indonesia",
     year: "2025",
-    description: "Sertifikat peserta Seminar Nasional dengan tema 'Pendidikan di Era AI: Dari Peluang Tranformasi hingga Tantangan Implementasi' yang diselenggarakan oleh Himpunan Mahasiswa Sistem Informasi di Universitas Teknologi Digital Indonesia pada tanggal 16 Maret 2025. Seminar ini membahas transformasi pendidikan dengan integrasi kecerdasan buatan dan tantangan implementasinya.",
-    image: "/certificates/seminar-nasional-ai-2025.png",
-    link: "/certificates/seminar-nasional-ai-2025.pdf",
+    description: "Berpartisipasi sebagai Seksi Konsumsi dalam kegiatan Latihan Kader & Rihlah UKM WAMIKA dengan tugas merencanakan, menyiapkan, dan mengoordinasikan kebutuhan konsumsi peserta serta panitia guna mendukung kelancaran pelaksanaan kegiatan.",
+    image: "/certificates/konsumsi-wamika-2025.jpg",
+    link: "/certificates/konsumsi-wamika-2025.pdf",
     skills: [
-      "Artificial Intelligence",
-      "Education Technology",
-      "Digital Transformation",
-      "AI Implementation",
-      "Future of Education"
+      "Event Management",
+      "Teamwork",
+      "Logistics",
+      "Coordination",
+      "Communication"
+    ],
+  },
+    {
+    title: "Sertifikat Magang – Product Manager PT VISINDO",
+    issuer: "PT VISINDO",
+    year: "2025",
+    description: "Melaksanakan kegiatan magang sebagai Product Manager di PT VISINDO dengan tanggung jawab mengelola perencanaan dan pengembangan produk, menyusun kebutuhan sistem, mengoordinasikan tim pengembang, serta memastikan proses pengembangan berjalan sesuai tujuan bisnis dan kebutuhan pengguna.",
+    image: "/certificates/magang-2025.jpeg",
+    link: "/certificates/magang-2025.pdf",
+    skills: [
+      "Product Management",
+      "System Analysis",
+      "Requirement Gathering",
+      "Team Coordination",
+      "Product Development"
     ],
   },
 ]
