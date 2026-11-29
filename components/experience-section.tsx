@@ -42,6 +42,31 @@ const experiences = [
     icon: Briefcase,
     color: "bg-green-500",
   },
+  {
+    title: "Product Manager (Magang)",
+    organization: "PT VISINDO",
+    period: "Agustus - Desember2025",
+    description: [
+      "Mengelola perencanaan dan pengembangan produk aplikasi web Sistem KeSORGA (jimpitan dan ronda digital) sesuai kebutuhan bisnis, alur pengguna, dan kesiapan fitur.",
+      "Menyusun spesifikasi kebutuhan sistem (requirement gathering) dan analisis alur kerja untuk fitur pengelolaan data warga, data rumah, data pengguna, kelompok ronda, transaksi iuran, presensi ronda, serta pelaporan dan rekap data.",
+      "Mengoordinasikan tim pengembang serta memvalidasi hasil implementasi fitur Sistem KeSORGA agar sesuai dengan spesifikasi kebutuhan pengguna dan target kualitas pengembangan."
+    ],
+    icon: Briefcase,
+    color: "bg-purple-500",
+  },
+  {
+    title: "Quality Assurance (Magang)",
+    organization: "PT IONs International Education - Tim IT Head Office, Yogyakarta",
+    period: "Agustus - Desember 2026",
+    description: [
+      "Merancang test case dan melaksanakan black-box testing pada aplikasi Density Living dengan teknik Equivalence Partitioning, Boundary Value Analysis, dan Error Guessing.",
+      "Mengidentifikasi dan mendokumentasikan bug report secara terstruktur serta mengevaluasi kualitas fungsional aplikasi.",
+      "Mengembangkan dan menjalankan automated testing pada aplikasi DO Jurnal menggunakan Playwright.",
+      "Berkolaborasi dengan tim IT Programmer dalam pelaporan temuan bug serta verifikasi perbaikan melalui retesting dan regression testing."
+    ],
+    icon: Briefcase,
+    color: "bg-red-500",
+  },
 ]
 
 export function ExperienceSection() {

@@ -85,9 +85,10 @@ export function HeroSection() {
                                 animate={{ opacity: 1 }}
                                 transition={{ duration: 0.6, delay: 0.6 }}
                             >
-                                Mahasiswa Sistem Informasi dengan minat pada pengembangan sistem berbasis teknologi informasi. 
-                                Memiliki pengalaman dalam analisis kebutuhan sistem, perancangan database, serta pengembangan 
-                                aplikasi web dan UI/UX.
+                                Mahasiswa Sistem Informasi dengan minat pada pengembangan sistem dan penjaminan kualitas perangkat lunak. 
+                                Berpengalaman sebagai Quality Assurance dan Product Manager, mulai dari analisis kebutuhan sistem, 
+                                koordinasi pengembangan web, hingga pengujian aplikasi secara manual dan otomatis. 
+                                Didukung pemahaman perancangan database, pengembangan web, dan desain UI/UX.
                             </motion.p>
                         </div>
                     </div>

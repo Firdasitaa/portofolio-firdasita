@@ -5,7 +5,7 @@ import { Badge } from "@/components/ui/badge"
 import { motion } from "framer-motion"
 import { useState } from "react"
 
-const skillTags = ["Komunikatif", "Kerja Sama Tim", "Adaptif", "Teliti", "Tanggung Jawab", "Manajemen Waktu", "Inisiatif Belajar Tinggi"]
+const skillTags = ["Teliti", "Berpikir Analitis", "Pemecahan Masalah", "Komunikatif", "Kerja Sama Tim", "Adaptif", "Tanggung Jawab", "Manajemen Waktu", "Inisiatif Belajar Tinggi"]
 
 const hardSkills = {
   webDevelopment: [
@@ -19,7 +19,7 @@ const hardSkills = {
     { name: "PHP", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" },
     { name: "MySQL", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" },
     { name: "phpMyAdmin", icon: "https://www.phpmyadmin.net/static/images/logo.png" },
-    { name: "XAMPP", icon: "https://cdn.simpleicons.org/xampp/FB7A24" },
+    { name: "Playwright", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" },
     { name: "GitHub", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" }
   ],
   organization: [
@@ -111,7 +111,7 @@ export function SkillsSection() {
             <div>
               <h3 className="text-base font-semibold text-foreground mb-4 flex items-center gap-2">
                 <span className="text-primary">•</span>
-                Pengembangan Web & CRUD
+                Pengembangan & Pengujian Web 
               </h3>
               <div className="flex flex-wrap gap-4">
                 {hardSkills.webDevelopment.map((skill, index) => (

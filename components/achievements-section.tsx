@@ -99,6 +99,21 @@ const certificates = [
       "Product Development"
     ],
   },
+  {
+    title: "Sertifikat Kompetensi Kelulusan – Belajar Dasar Pemrograman Web",
+    issuer: "Dicoding Indonesia",
+    year: "2026",
+    description: "Menyelesaikan kelas Belajar Dasar Pemrograman Web di Dicoding Indonesia dengan materi mencakup penyusunan struktur HTML semantik, penerapan styling CSS, pengaturan tata letak responsif menggunakan Flexbox dan media query, serta penyelesaian ujian akhir dan proyek pembuatan halaman website.",
+    image: "/certificates/sertifikat-dicoding-2026.jpg",
+    link: "/certificates/sertifikat-dicoding-2026.pdf",
+    skills: [
+      "HTML",
+      "CSS",
+      "Semantic HTML",
+      "Flexbox",
+      "Responsive Web"
+    ],
+  },
 ]
 
 export function AchievementsSection() {
